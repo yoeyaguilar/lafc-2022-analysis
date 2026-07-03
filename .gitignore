@@ -1,0 +1,15 @@
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Generated outputs
+*.png
+lafc_2022_clean.csv
+
+# Data files - not mine to redistribute
+mls_2022_all_matches.csv
+
+# OS files
+.DS_Store
+Thumbs.db
